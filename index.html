@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html
+  lang="ko"
+  data-lang="ko"
+  data-title-ko="Flonic (플로닉) — 공식 홈페이지"
+  data-title-en="Flonic — Official Website"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flonic (플로닉) — 공식 홈페이지</title>
+    <meta
+      name="description"
+      content="Flonic(플로닉) 공식 서비스 및 앱 소개, 개발자 정보, 고객 지원 및 개인정보처리방침 안내 페이지입니다."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Flonic (플로닉) — Official Website" />
+    <meta
+      property="og:description"
+      content="Flonic 공식 서비스 소개, 개발자 연락처 및 개인정보처리방침 안내"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <!--
+      ============================================================
+      [수정 가이드] 배포 전 아래 항목을 실제 정보로 변경해 주세요.
+      1. 봉창희 / ChangHee Bong -> Google Play Console 등록 개발자명
+      2. contact@flonic.example -> 실제 문의 수신 이메일 (Play Console과 동일 권장)
+      3. https://changheebong.github.io/flonic/ -> 실제 GitHub Pages 주소
+      4. 서비스/앱 설명 문구 -> 실제 플로닉(Flonic) 기능에 맞게 수정
+      ============================================================
+    -->
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span>Flonic</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#about">
+            <span class="lang-ko">서비스 소개</span>
+            <span class="lang-en">About</span>
+          </a>
+          <a href="#features">
+            <span class="lang-ko">주요 기능</span>
+            <span class="lang-en">Features</span>
+          </a>
+          <a href="#developer">
+            <span class="lang-ko">운영 정보</span>
+            <span class="lang-en">Developer</span>
+          </a>
+          <a href="#contact">
+            <span class="lang-ko">문의하기</span>
+            <span class="lang-en">Contact</span>
+          </a>
+          <a href="privacy.html">
+            <span class="lang-ko">개인정보처리방침</span>
+            <span class="lang-en">Privacy Policy</span>
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-set-lang="ko" aria-pressed="true">
+              KO
+            </button>
+            <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Service Overview -->
+      <section class="hero" id="about">
+        <div class="container hero-grid">
+          <div>
+            <div class="badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="lang-ko">Flonic 공식 서비스 안내</span>
+              <span class="lang-en">Official Flonic Service Page</span>
+            </div>
+
+            <h1>
+              <span class="lang-ko">더 간결하고 스마트한 일상,<br />플로닉(Flonic)</span>
+              <span class="lang-en">Simpler, Smarter Everyday Flow<br />with Flonic</span>
+            </h1>
+
+            <p class="hero-lead">
+              <span class="lang-ko">
+                플로닉(Flonic)은 사용자가 필요한 기능에 빠르게 집중할 수 있도록 설계된
+                모바일 앱 및 디지털 서비스입니다. 직관적인 인터페이스와 안정적인 경험을
+                제공하며, 투명한 개인정보 보호 기준을 준수합니다.
+              </span>
+              <span class="lang-en">
+                Flonic is a mobile app and digital service designed to help users focus on
+                what matters most. We deliver an intuitive interface, reliable performance,
+                and transparent privacy practices.
+              </span>
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">
+                <span class="lang-ko">개발자 문의하기</span>
+                <span class="lang-en">Contact Developer</span>
+              </a>
+              <a class="btn btn-secondary" href="privacy.html">
+                <span class="lang-ko">개인정보처리방침 보기</span>
+                <span class="lang-en">Privacy Policy</span>
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <span>
+                <span class="lang-ko">플랫폼: Android (Google Play)</span>
+                <span class="lang-en">Platform: Android (Google Play)</span>
+              </span>
+              <span>
+                <span class="lang-ko">운영: 개인 개발자</span>
+                <span class="lang-en">Operator: Individual Developer</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- App Information Summary Card -->
+          <aside class="preview-card" aria-label="App Summary">
+            <div class="preview-header">
+              <div class="app-identity">
+                <div class="app-icon-lg" aria-hidden="true">F</div>
+                <div>
+                  <h2>Flonic <span class="lang-ko">(플로닉)</span></h2>
+                  <p>
+                    <span class="lang-ko">모바일 애플리케이션</span>
+                    <span class="lang-en">Mobile Application</span>
+                  </p>
+                </div>
+              </div>
+              <span class="status-pill">
+                <span class="lang-ko">운영 중 / 준비 중</span>
+                <span class="lang-en">Active</span>
+              </span>
+            </div>
+
+            <ul class="preview-list">
+              <li>
+                <span>
+                  <span class="lang-ko">서비스명</span>
+                  <span class="lang-en">App / Service</span>
+                </span>
+                <span>Flonic (플로닉)</span>
+              </li>
+              <li>
+                <span>
+                  <span class="lang-ko">지원 플랫폼</span>
+                  <span class="lang-en">Platform</span>
+                </span>
+                <span>Android (Google Play)</span>
+              </li>
+              <li>
+                <span>
+                  <span class="lang-ko">개발자</span>
+                  <span class="lang-en">Developer</span>
+                </span>
+                <span>
+                  <span class="lang-ko">봉창희</span>
+                  <span class="lang-en">ChangHee Bong</span>
+                </span>
+              </li>
+              <li>
+                <span>
+                  <span class="lang-ko">지원 이메일</span>
+                  <span class="lang-en">Support Email</span>
+                </span>
+                <span><a href="mailto:contact@flonic.example">contact@flonic.example</a></span>
+              </li>
+            </ul>
+
+            <p class="preview-note">
+              <span class="lang-ko">
+                Google Play 출시 후 스토어 다운로드 링크가 이 영역에 연결됩니다.
+              </span>
+              <span class="lang-en">
+                Google Play Store download link will be linked here upon release.
+              </span>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="section section-alt" id="features">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">
+              <span class="lang-ko">KEY FEATURES</span>
+              <span class="lang-en">KEY FEATURES</span>
+            </div>
+            <h2>
+              <span class="lang-ko">플로닉이 제공하는 핵심 가치</span>
+              <span class="lang-en">What Flonic Offers</span>
+            </h2>
+            <p>
+              <span class="lang-ko">
+                복잡함을 덜어내고 사용자가 매일 편안하게 사용할 수 있는 기능을 중심으로 설계했습니다.
+              </span>
+              <span class="lang-en">
+                Designed around clean workflows and practical tools that stay fast, simple,
+                and dependable every day.
+              </span>
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">01</div>
+              <h3>
+                <span class="lang-ko">직관적인 사용자 경험</span>
+                <span class="lang-en">Intuitive User Experience</span>
+              </h3>
+              <p>
+                <span class="lang-ko">
+                  불필요한 단계를 줄인 깔끔한 화면 구성으로 처음 사용하는 사용자도 쉽게 기능을
+                  익히고 활용할 수 있습니다.
+                </span>
+                <span class="lang-en">
+                  A clean, distraction-free interface that helps users get started right away
+                  without a steep learning curve.
+                </span>
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">02</div>
+              <h3>
+                <span class="lang-ko">안정적인 모바일 성능</span>
+                <span class="lang-en">Reliable Mobile Performance</span>
+              </h3>
+              <p>
+                <span class="lang-ko">
+                  다양한 Android 기기 환경에서 빠르고 쾌적하게 동작하도록 최적화하고,
+                  지속적인 업데이트로 품질을 개선합니다.
+                </span>
+                <span class="lang-en">
+                  Optimized for responsive performance across Android devices, backed by
+                  ongoing maintenance and stability updates.
+                </span>
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">03</div>
+              <h3>
+                <span class="lang-ko">투명한 개인정보 보호</span>
+                <span class="lang-en">Transparent Privacy</span>
+              </h3>
+              <p>
+                <span class="lang-ko">
+                  서비스 제공에 꼭 필요한 최소한의 정보만 처리하며, 데이터 처리 기준과 삭제
+                  절차를 개인정보처리방침에 명확히 공개합니다.
+                </span>
+                <span class="lang-en">
+                  We collect only the minimum data necessary for service operation and clearly
+                  document our data handling and deletion procedures.
+                </span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Developer Info & Support Contact -->
+      <section class="section" id="developer">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">DEVELOPER &amp; SUPPORT</div>
+            <h2>
+              <span class="lang-ko">서비스 운영 주체 및 개발자 연락처</span>
+              <span class="lang-en">Developer Information &amp; Support</span>
+            </h2>
+            <p>
+              <span class="lang-ko">
+                플로닉(Flonic)의 공식 운영 정보와 고객 지원 안내입니다. 앱 이용 문의, 오류 제보,
+                개인정보 관련 요청은 아래 연락처로 접수하실 수 있습니다.
+              </span>
+              <span class="lang-en">
+                Official operator details and support channels for Flonic. Reach out via email
+                for user support, bug reports, or privacy requests.
+              </span>
+            </p>
+          </div>
+
+          <div class="info-grid">
+            <!-- Operator Info Card -->
+            <div class="card">
+              <h3>
+                <span class="lang-ko">서비스 운영 주체 정보</span>
+                <span class="lang-en">Service Operator Details</span>
+              </h3>
+
+              <table class="info-table">
+                <tbody>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">서비스 / 브랜드명</span>
+                      <span class="lang-en">Service / Brand</span>
+                    </th>
+                    <td>Flonic (플로닉)</td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">운영 주체 유형</span>
+                      <span class="lang-en">Operator Type</span>
+                    </th>
+                    <td>
+                      <span class="lang-ko">개인 개발자</span>
+                      <span class="lang-en">Individual Developer</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">개발자명</span>
+                      <span class="lang-en">Developer Name</span>
+                    </th>
+                    <td>
+                      <span class="lang-ko">봉창희</span>
+                      <span class="lang-en">ChangHee Bong</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">운영 국가</span>
+                      <span class="lang-en">Country / Region</span>
+                    </th>
+                    <td>
+                      <span class="lang-ko">대한민국</span>
+                      <span class="lang-en">Republic of Korea</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">공식 웹사이트</span>
+                      <span class="lang-en">Official Website</span>
+                    </th>
+                    <td>https://changheebong.github.io/flonic/</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Contact & Policies Card -->
+            <div class="card" id="contact">
+              <h3>
+                <span class="lang-ko">개발자 연락처 및 고객 지원</span>
+                <span class="lang-en">Developer Contact &amp; Support</span>
+              </h3>
+
+              <table class="info-table">
+                <tbody>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">문의 이메일</span>
+                      <span class="lang-en">Support Email</span>
+                    </th>
+                    <td>
+                      <a href="mailto:contact@flonic.example">contact@flonic.example</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">문의 가능 항목</span>
+                      <span class="lang-en">Inquiry Scope</span>
+                    </th>
+                    <td>
+                      <span class="lang-ko">
+                        앱 이용 문의, 오류 제보, 기능 제안, 개인정보 및 데이터 삭제 요청
+                      </span>
+                      <span class="lang-en">
+                        App support, bug reports, feature feedback, privacy &amp; data deletion
+                        requests
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>
+                      <span class="lang-ko">응답 안내</span>
+                      <span class="lang-en">Response Time</span>
+                    </th>
+                    <td>
+                      <span class="lang-ko">영업일 기준 2~3일 이내 회신</span>
+                      <span class="lang-en">Within 2–3 business days</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="policy-links-box">
+                <strong>
+                  <span class="lang-ko">정책 및 법적 고지 문서</span>
+                  <span class="lang-en">Policies &amp; Legal Documents</span>
+                </strong>
+                <div class="policy-links-row">
+                  <a href="privacy.html">
+                    <span class="lang-ko">개인정보처리방침 →</span>
+                    <span class="lang-en">Privacy Policy →</span>
+                  </a>
+                  <a href="privacy.html#data-deletion">
+                    <span class="lang-ko">데이터 삭제 요청 안내 →</span>
+                    <span class="lang-en">Data Deletion Guide →</span>
+                  </a>
+                  <a href="terms.html">
+                    <span class="lang-ko">이용약관 →</span>
+                    <span class="lang-en">Terms of Service →</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Flonic</strong> ·
+          <span class="lang-ko">운영: 봉창희</span>
+          <span class="lang-en">Operated by ChangHee Bong</span>
+          <br />
+          <span>© 2026 Flonic. All rights reserved.</span>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">
+            <span class="lang-ko">홈</span>
+            <span class="lang-en">Home</span>
+          </a>
+          <a href="privacy.html">
+            <span class="lang-ko">개인정보처리방침</span>
+            <span class="lang-en">Privacy Policy</span>
+          </a>
+          <a href="terms.html">
+            <span class="lang-ko">이용약관</span>
+            <span class="lang-en">Terms of Service</span>
+          </a>
+          <a href="mailto:contact@flonic.example">contact@flonic.example</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
