@@ -20,7 +20,7 @@ Google Play Console 개발자 계정 등록 및 앱 심사 제출용으로 구�
 | --- | --- | --- |
 | `[개발자명]` | 실제 개발자명 (한국어) | Google Play Console 개발자명과 일치 권장 |
 | `[Developer Name]` | 실제 개발자명 (영문) | 영문 페이지 표기용 |
-| `contact@flonic.example` | 실제 문의 수신 이메일 | **Play Console 개발자 연락처 이메일과 동일하게 설정** |
+| `chbong0912@gmail.com` | 실제 문의 수신 이메일 | **Play Console 개발자 연락처 이메일과 동일하게 설정** |
 | `https://changheebong.github.io/flonic/` | 실제 GitHub Pages URL | 리포지토리 생성 후 주소 반영 |
 
 > **선택 수정:**
